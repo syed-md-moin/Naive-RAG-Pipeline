@@ -86,7 +86,6 @@ This project implements a basic Naive RAG workflow using a PDF document as its k
 Naive-RAG-Pipeline/
 │
 ├── main.ipynb          # RAG pipeline implementation
-├── medical_report.pdf  # Sample knowledge document
 ├── .env.example        # Environment configuration template
 ├── .gitignore          # Git ignore rules
 └── README.md           # Project documentation
