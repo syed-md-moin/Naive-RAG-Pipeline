@@ -1,0 +1,7 @@
+dotenv
+langchain
+langchain-groq
+pymupdf
+langchain-community
+langchain-huggingface
+sentence-transformers
